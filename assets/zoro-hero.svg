@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 480" width="480" height="480" role="img" aria-label="Three Sword Style — Santoryu">
+  <defs>
+    <radialGradient id="aura" cx="50%" cy="46%" r="55%">
+      <stop offset="0" stop-color="#52b788" stop-opacity="0.55"/>
+      <stop offset="0.45" stop-color="#2d6a4f" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#081c15" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="hsteel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f8f9fa"/>
+      <stop offset="0.5" stop-color="#ced4da"/>
+      <stop offset="1" stop-color="#868e96"/>
+    </linearGradient>
+    <filter id="hglow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="soft" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="6"/>
+    </filter>
+    <g id="hkatana">
+      <ellipse cx="240" cy="298" rx="18" ry="6" fill="#d4a017"/>
+      <rect x="232" y="298" width="16" height="104" rx="4" fill="#1b1b1b"/>
+      <line x1="232" y1="314" x2="248" y2="318" stroke="#444" stroke-width="2.4"/>
+      <line x1="232" y1="330" x2="248" y2="334" stroke="#444" stroke-width="2.4"/>
+      <line x1="232" y1="346" x2="248" y2="350" stroke="#444" stroke-width="2.4"/>
+      <line x1="232" y1="362" x2="248" y2="366" stroke="#444" stroke-width="2.4"/>
+      <circle cx="240" cy="404" r="7" fill="#d4a017"/>
+      <polygon points="234,298 234,96 240,68 246,96 246,298" fill="url(#hsteel)" stroke="#52b788" stroke-width="1.4"/>
+      <line x1="240" y1="100" x2="240" y2="292" stroke="#f1f3f5" stroke-width="1.4" opacity="0.65"/>
+    </g>
+  </defs>
+
+  <circle cx="240" cy="222" r="220" fill="url(#aura)"/>
+
+  <!-- motion slashes -->
+  <g filter="url(#soft)" opacity="0.5" stroke="#74c69d" fill="none" stroke-linecap="round">
+    <path d="M70 150 Q 240 90 420 165" stroke-width="5"/>
+    <path d="M80 320 Q 240 380 410 305" stroke-width="4"/>
+  </g>
+
+  <g filter="url(#hglow)">
+    <use href="#hkatana" transform="rotate(-55 240 240)"/>
+    <use href="#hkatana" transform="rotate(55 240 240)"/>
+    <use href="#hkatana"/>
+  </g>
+
+  <!-- center boss + earrings -->
+  <circle cx="240" cy="240" r="13" fill="#0c1712" stroke="#52b788" stroke-width="2"/>
+  <circle cx="240" cy="240" r="4.5" fill="#d00000"/>
+  <g fill="#d4a017">
+    <circle cx="318" cy="300" r="5"/>
+    <circle cx="330" cy="312" r="5"/>
+    <circle cx="342" cy="324" r="5"/>
+  </g>
+</svg>
